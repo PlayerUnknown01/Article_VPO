@@ -1,10 +1,8 @@
-*.bib
 *.aux
 *.bbl
 *.blg
 *.dvi
 *.fdb_latexmk
 *.fls
-*.pdf
 *.run.xml
 *.synctex.gz
